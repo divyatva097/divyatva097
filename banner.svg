@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-labelledby="t">
+  <title id="t">Profile banner</title>
+  <rect width="1280" height="340" rx="18" fill="#17223b"/>
+
+  <!-- ============ EDIT THE THREE LINES OF TEXT BELOW ============ -->
+  <text x="72" y="142" fill="#ffffff" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="-1.5">Divyatva Pandey</text>
+  <text x="74" y="192" fill="#ffe169" font-family="Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="600">AI Engineer</text>
+  <text x="74" y="250" fill="#c9d2e6" font-family="Georgia, 'Times New Roman', serif" font-size="23">LLM systems that answer from real data, and can be measured.</text>
+  <!-- ============================================================ -->
+
+  <!-- A query point and its five nearest neighbours in a vector space -->
+  <circle cx="1022" cy="168" r="76.6" fill="none" stroke="#ffe169" stroke-opacity="0.38" stroke-width="1.5" stroke-dasharray="3 7"/>
+  <line x1="1022" y1="168" x2="970.8" y2="157.6" stroke="#ffffff" stroke-opacity="0.75" stroke-width="1.5"/>
+  <line x1="1022" y1="168" x2="1040.4" y2="217.2" stroke="#ffffff" stroke-opacity="0.75" stroke-width="1.5"/>
+  <line x1="1022" y1="168" x2="1072.3" y2="200.0" stroke="#ffffff" stroke-opacity="0.75" stroke-width="1.5"/>
+  <line x1="1022" y1="168" x2="1072.5" y2="125.8" stroke="#ffffff" stroke-opacity="0.75" stroke-width="1.5"/>
+  <line x1="1022" y1="168" x2="969.4" y2="210.5" stroke="#ffffff" stroke-opacity="0.75" stroke-width="1.5"/>
+  <circle cx="958.5" cy="103.2" r="3.2" fill="#4f6290"/>
+  <circle cx="869.1" cy="272.6" r="3.2" fill="#4f6290"/>
+  <circle cx="1040.4" cy="217.2" r="5" fill="#ffffff"/>
+  <circle cx="1149.1" cy="155.0" r="3.2" fill="#4f6290"/>
+  <circle cx="864.5" cy="83.2" r="3.2" fill="#4f6290"/>
+  <circle cx="1100.8" cy="87.5" r="3.2" fill="#4f6290"/>
+  <circle cx="1072.3" cy="200.0" r="5" fill="#ffffff"/>
+  <circle cx="824.8" cy="240.5" r="3.2" fill="#4f6290"/>
+  <circle cx="1149.9" cy="99.5" r="3.2" fill="#4f6290"/>
+  <circle cx="1102.1" cy="227.6" r="3.2" fill="#4f6290"/>
+  <circle cx="852.0" cy="212.1" r="3.2" fill="#4f6290"/>
+  <circle cx="1086.6" cy="289.0" r="3.2" fill="#4f6290"/>
+  <circle cx="822.3" cy="124.8" r="3.2" fill="#4f6290"/>
+  <circle cx="969.4" cy="210.5" r="5" fill="#ffffff"/>
+  <circle cx="809.0" cy="79.5" r="3.2" fill="#4f6290"/>
+  <circle cx="1024.6" cy="264.3" r="3.2" fill="#4f6290"/>
+  <circle cx="1072.5" cy="125.8" r="5" fill="#ffffff"/>
+  <circle cx="1163.8" cy="232.3" r="3.2" fill="#4f6290"/>
+  <circle cx="1152.9" cy="284.5" r="3.2" fill="#4f6290"/>
+  <circle cx="900.6" cy="154.5" r="3.2" fill="#4f6290"/>
+  <circle cx="970.8" cy="157.6" r="5" fill="#ffffff"/>
+  <circle cx="1202.5" cy="114.4" r="3.2" fill="#4f6290"/>
+  <circle cx="888.0" cy="216.2" r="3.2" fill="#4f6290"/>
+  <circle cx="915.2" cy="268.6" r="3.2" fill="#4f6290"/>
+  <circle cx="958.0" cy="265.5" r="3.2" fill="#4f6290"/>
+  <circle cx="1077.3" cy="62.0" r="3.2" fill="#4f6290"/>
+  <circle cx="898.7" cy="186.6" r="3.2" fill="#4f6290"/>
+  <circle cx="864.5" cy="127.6" r="3.2" fill="#4f6290"/>
+  <circle cx="1203.8" cy="267.6" r="3.2" fill="#4f6290"/>
+  <circle cx="1141.9" cy="53.4" r="3.2" fill="#4f6290"/>
+  <circle cx="829.8" cy="172.4" r="3.2" fill="#4f6290"/>
+  <circle cx="1054.6" cy="251.7" r="3.2" fill="#4f6290"/>
+  <circle cx="1131.8" cy="217.5" r="3.2" fill="#4f6290"/>
+  <circle cx="934.1" cy="136.9" r="3.2" fill="#4f6290"/>
+  <circle cx="912.7" cy="51.9" r="3.2" fill="#4f6290"/>
+  <circle cx="1134.0" cy="257.6" r="3.2" fill="#4f6290"/>
+  <circle cx="1215.9" cy="212.1" r="3.2" fill="#4f6290"/>
+  <circle cx="1113.0" cy="138.3" r="3.2" fill="#4f6290"/>
+  <circle cx="805.1" cy="206.7" r="3.2" fill="#4f6290"/>
+  <circle cx="806.8" cy="280.9" r="3.2" fill="#4f6290"/>
+  <circle cx="912.2" cy="113.0" r="3.2" fill="#4f6290"/>
+  <circle cx="1209.6" cy="82.7" r="3.2" fill="#4f6290"/>
+  <circle cx="946.1" cy="47.8" r="3.2" fill="#4f6290"/>
+  <circle cx="837.7" cy="290.6" r="3.2" fill="#4f6290"/>
+  <circle cx="1184.5" cy="193.3" r="3.2" fill="#4f6290"/>
+  <circle cx="1196.2" cy="50.4" r="3.2" fill="#4f6290"/>
+  <circle cx="1201.0" cy="144.8" r="3.2" fill="#4f6290"/>
+  <circle cx="1214.7" cy="175.3" r="3.2" fill="#4f6290"/>
+  <circle cx="1022" cy="168" r="8.5" fill="#ffe169"/>
+</svg>
